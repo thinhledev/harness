@@ -1,10 +1,15 @@
 {
   "name": "harness",
+  "displayName": "Harness",
   "version": "0.1.0",
   "description": "A portable process for AI coding agents: UI design, technical design, write, review, verify. Five stage skills and five role agents; run `npx @thinhledev/harness init` in a project to record its facts and guardrails (also sets the project up for Codex).",
   "author": { "name": "Thinh Le" },
   "homepage": "https://github.com/thinhledev/harness",
   "repository": "https://github.com/thinhledev/harness",
   "license": "MIT",
-  "keywords": ["process", "agents", "skills", "review", "verification"]
+  "keywords": ["process", "agents", "skills", "review", "verification"],
+  "documentationUrl": "https://github.com/thinhledev/harness#readme",
+  "supportUrl": "https://github.com/thinhledev/harness/issues",
+  "privacyPolicyUrl": "https://github.com/thinhledev/harness/blob/master/PRIVACY.md",
+  "termsOfServiceUrl": "https://github.com/thinhledev/harness/blob/master/LICENSE"
 }
