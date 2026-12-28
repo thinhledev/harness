@@ -64,7 +64,7 @@ Options:
 
 ```
 /plugin marketplace add thinhledev/harness
-/plugin install harness@thinhledev
+/plugin install harness-loop@thinhledev
 ```
 
 The plugin ships the skills and agents. Run `init` once per project so the agents have facts and guardrails to read.

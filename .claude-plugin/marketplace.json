@@ -6,7 +6,7 @@
   },
   "plugins": [
     {
-      "name": "harness",
+      "name": "harness-loop",
       "source": "./",
       "description": "Five-stage process for coding agents: UI design, technical design, write, review, verify."
     }
