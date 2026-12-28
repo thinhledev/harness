@@ -36,7 +36,7 @@ export function agentToml(agent, version) {
 
 /** A single-line TOML basic string. JSON escapes are a subset of TOML's. */
 function basicString(text) {
-  return JSON.stringify(text).replace(/[]/g, '\\u007f');
+  return JSON.stringify(text).replace(/[\x7f]/g, '\\u007f');
 }
 
 /** Multi-line literal string when possible (no escaping), basic otherwise. */

@@ -39,7 +39,7 @@ test('TOML strings survive quotes, backslashes and triple quotes', { skip: !pyth
   const agent = {
     name: 'odd',
     from: 'agents/odd.md',
-    fields: { description: 'Say "hi" \\ bye\ttab' },
+    fields: { description: 'Say "hi" \\ bye\ttab\x7fdel' },
     body: "Literal ''' breaks literal strings.\nBackslash \\n stays, \"\"\" too.\n",
   };
   const parsed = parseToml(agentToml(agent, '0.1.0'));
